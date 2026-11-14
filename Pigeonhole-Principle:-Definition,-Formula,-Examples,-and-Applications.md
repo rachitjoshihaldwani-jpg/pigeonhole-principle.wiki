@@ -11,7 +11,7 @@ In this article, we will understand the Pigeonhole Principle, its formula, diffe
 
 **What Is the Pigeonhole Principle?**
 
-The [Pigeonhole Principle](https://www.tpointtech.com/pigeonhole-principle)states that if more than n objects are placed into n boxes, at least one box must contain two or more objects.
+The [Pigeonhole Principle](https://www.tpointtech.com/pigeonhole-principle) states that if more than n objects are placed into n boxes, at least one box must contain two or more objects.
 
 Here:
 
